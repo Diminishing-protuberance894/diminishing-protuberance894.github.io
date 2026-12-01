@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="A11y Scan icon">
+  <rect x="0" y="0" width="160" height="160" rx="28" fill="#1E1B4B"/>
+  <rect x="10" y="10" width="140" height="140" rx="22" fill="#D97706"/>
+
+  <path fill="#1E1B4B" d="M16 80c24-32 52-48 64-48s40 16 64 48c-24 32-52 48-64 48S40 112 16 80Z"/>
+  <path fill="#FFFFFF" d="M34 80c16-20 34-30 46-30s30 10 46 30c-16 20-34 30-46 30s-30-10-46-30Z"/>
+
+  <circle cx="80" cy="80" r="26" fill="#1E1B4B"/>
+  <circle cx="80" cy="80" r="16" fill="#D97706"/>
+
+  <path fill="#FFFFFF" d="M70 80l8 8 18-18c2-2 5-2 7 0s2 5 0 7l-21 21c-2 2-5 2-7 0l-11-11c-2-2-2-5 0-7s5-2 6 0Z"/>
+</svg>
